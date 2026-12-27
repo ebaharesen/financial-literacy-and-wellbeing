@@ -41,6 +41,28 @@ Household income and age were incorporated as categorical control variables.
 
 These findings identify statistical associations rather than causal relationships.
 
+## Data Visualisations
+
+Financial Well-Being Distribution
+
+<img width="2959" height="1759" alt="01_wellbeing_distribution" src="https://github.com/user-attachments/assets/cd417f30-ce21-40cb-ad1e-4cc7b94f5960" />
+
+Financial Knowledge Distribution
+
+<img width="2959" height="1759" alt="02_knowledge_distribution" src="https://github.com/user-attachments/assets/6d299384-d1bb-4f74-9fe9-8b5be8bee060" />
+
+Financial Well-Being by Household Income
+
+<img width="3259" height="1758" alt="03_wellbeing_by_income" src="https://github.com/user-attachments/assets/86e81c67-7b41-4e5d-a215-7fdf7eda3397" />
+
+Financial Knowledge and Financial Well-Being
+
+<img width="2959" height="1759" alt="04_knowledge_and_wellbeing" src="https://github.com/user-attachments/assets/3d455b39-be98-49e7-bbb0-059bb0cf57eb" />
+
+Regression Results
+
+<img width="2660" height="1459" alt="05_regression_coefficients" src="https://github.com/user-attachments/assets/2100c5a8-7d8a-4b12-8b82-a0f4b396f04c" />
+
 ## Commercial Implications
 
 The findings provide a basis for investigating:
