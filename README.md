@@ -1,9 +1,3 @@
-# financial-literacy-and-wellbeing
-Survey-weighted analysis of financial literacy and financial well-being using Python, behavioural science and regression modelling.
-# Beyond Income: Financial Literacy and Financial Well-Being
-
-An independent behavioural finance research project combining behavioural science, quantitative data analysis and commercial reasoning.
-
 ## Project Overview
 
 Does financial literacy remain associated with financial well-being after accounting for household income and age?
