@@ -17,7 +17,7 @@ The objective is to explore the implications of financial knowledge for consumer
 - Source: Consumer Financial Protection Bureau (CFPB)
 - Survey year: 2016
 - Original sample: 6,394 respondents
-- Final analytical sample: [insert sample size]
+- Final analytical sample: 6389
 - Geography: United States
 
 ## Methodology
@@ -34,30 +34,12 @@ Household income and age were incorporated as categorical control variables.
 
 ## Key Findings
 
-- Financial knowledge and financial well-being demonstrated a weighted correlation of [value].
-- The difference in financial well-being between the lowest and highest household income groups was [value] points.
-- After controlling for household income and age, financial knowledge had an estimated regression coefficient of [value].
-- Sensitivity analysis demonstrated [insert finding].
+- Financial knowledge and financial well-being demonstrated a weighted correlation of 0.301.
+- The difference in weighted mean financial well-being between the lowest and highest household income groups was 16.0 points.
+- After controlling for household income and age, financial knowledge had an estimated regression coefficient of 1.777.
+- Sensitivity analysis demonstrated that the positive and statistically significant association persisted across both financial knowledge measures, indicating that the principal finding was relatively robust to the choice of measurement instrument, although the magnitude of the association varied.
 
 These findings identify statistical associations rather than causal relationships.
-
-## Data Visualisations
-
-### Financial Well-Being Distribution
-
-![Financial well-being distribution](figures/01_wellbeing_distribution.png)
-
-### Financial Well-Being by Household Income
-
-![Income analysis](figures/03_wellbeing_by_income.png)
-
-### Financial Knowledge and Financial Well-Being
-
-![Knowledge analysis](figures/04_knowledge_and_wellbeing.png)
-
-### Regression Results
-
-![Regression coefficients](figures/05_regression_coefficients.png)
 
 ## Commercial Implications
 
@@ -90,19 +72,9 @@ These concepts provide a theoretical framework rather than directly measured neu
 
 The cross-sectional nature of the dataset prevents causal inference. Additional limitations include potential unobserved confounding, approximate survey-adjusted inference and the historical and geographical context of the data.
 
-## Project Files
-
-- [Full analytical notebook](financial_wellbeing_analysis.ipynb)
-- [Data visualisations](figures/)
-- [Statistical results](results/)
-
-## Data Source
-
-[CFPB National Financial Well-Being Survey](https://www.consumerfinance.gov/data-research/financial-well-being-survey-data/)
-
 ## Author
 
-Bahar Esen
+Eylul Bahar Esen
 
 Neuroscience BSc | University College London
 
